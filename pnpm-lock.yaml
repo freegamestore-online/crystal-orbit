@@ -20,8 +20,8 @@ importers:
         specifier: ^7
         version: 7.54.3(@babylonjs/core@7.54.3)(babylonjs-gltf2interface@7.54.3)
       '@freegamestore/games':
-        specifier: ^0.20.2
-        version: 0.20.2(react@19.2.5)
+        specifier: ^0.20.3
+        version: 0.20.3(react@19.2.5)
       react:
         specifier: ^19
         version: 19.2.5
@@ -881,8 +881,8 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@freegamestore/games@0.20.2':
-    resolution: {integrity: sha512-P6VDhSSuesHdF0nZYPQAbgENeRSc67gnGHpSN3b/iU4FHcDbm3c9cSOcLVeFeWz8qBRsKxwSWqqTgqaHxfIsDg==}
+  '@freegamestore/games@0.20.3':
+    resolution: {integrity: sha512-VEa7agBUfjdRhPkgxQfRdn81/LzKOf9zPC4nhMIfK5rtvSmqi7WkEM9KqXDeVDdzYwkOzpUFr9PH2Lns2VvTGQ==}
     engines: {node: '>=22'}
     peerDependencies:
       react: ^19.0.0
@@ -2617,7 +2617,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 7.29.7
       '@babel/helper-validator-option': 7.29.7
-      browserslist: 4.28.2
+      browserslist: 4.29.5
       lru-cache: 5.1.1
       semver: 6.3.1
 
@@ -3248,7 +3248,7 @@ snapshots:
     dependencies:
       '@babel/core': 7.29.0
       '@babel/helper-plugin-utils': 7.29.7
-      '@babel/types': 7.29.0
+      '@babel/types': 7.29.11
       esutils: 2.0.3
 
   '@babel/runtime@7.29.13': {}
@@ -3418,7 +3418,7 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@freegamestore/games@0.20.2(react@19.2.5)':
+  '@freegamestore/games@0.20.3(react@19.2.5)':
     dependencies:
       react: 19.2.5
 
@@ -3453,7 +3453,7 @@ snapshots:
   '@rollup/plugin-babel@6.1.0(@babel/core@7.29.0)(@types/babel__core@7.20.5)(rollup@4.60.2)':
     dependencies:
       '@babel/core': 7.29.0
-      '@babel/helper-module-imports': 7.28.6
+      '@babel/helper-module-imports': 7.29.7
       '@rollup/pluginutils': 5.5.1(rollup@4.60.2)
     optionalDependencies:
       '@types/babel__core': 7.20.5
